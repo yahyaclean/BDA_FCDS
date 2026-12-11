@@ -1,0 +1,10 @@
+--- HDFS tree ---
+drwxr-xr-x   - student supergroup          0 2026-12-10 23:05 /bigdata_project/output
+drwxr-xr-x   - student supergroup          0 2026-12-10 23:05 /bigdata_project/processed
+drwxr-xr-x   - student supergroup          0 2026-12-10 23:05 /bigdata_project/raw
+drwxr-xr-x   - student supergroup          0 2026-12-10 23:05 /bigdata_project/raw/airlines
+-rw-r--r--   1 student supergroup        359 2026-12-10 23:05 /bigdata_project/raw/airlines/airlines.csv
+drwxr-xr-x   - student supergroup          0 2026-12-10 23:05 /bigdata_project/raw/airports
+-rw-r--r--   1 student supergroup     23.3 K 2026-12-10 23:05 /bigdata_project/raw/airports/airports.csv
+drwxr-xr-x   - student supergroup          0 2026-12-10 23:05 /bigdata_project/raw/flights
+-rw-r--r--   1 student supergroup    565.0 M 2026-12-10 23:05 /bigdata_project/raw/flights/flights.csv

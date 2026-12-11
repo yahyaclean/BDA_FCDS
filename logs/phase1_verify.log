@@ -1,0 +1,11 @@
+--- local line counts ---
+       15 /home/student/bigdata_project/data/airlines.csv
+      323 /home/student/bigdata_project/data/airports.csv
+  5819080 /home/student/bigdata_project/data/flights.csv
+  5819418 total
+--- flights header ---
+YEAR,MONTH,DAY,DAY_OF_WEEK,AIRLINE,FLIGHT_NUMBER,TAIL_NUMBER,ORIGIN_AIRPORT,DESTINATION_AIRPORT,SCHEDULED_DEPARTURE,DEPARTURE_TIME,DEPARTURE_DELAY,TAXI_OUT,WHEELS_OFF,SCHEDULED_TIME,ELAPSED_TIME,AIR_TIME,DISTANCE,WHEELS_ON,TAXI_IN,SCHEDULED_ARRIVAL,ARRIVAL_TIME,ARRIVAL_DELAY,DIVERTED,CANCELLED,CANCELLATION_REASON,AIR_SYSTEM_DELAY,SECURITY_DELAY,AIRLINE_DELAY,LATE_AIRCRAFT_DELAY,WEATHER_DELAY
+--- HDFS sizes ---
+359      359      /bigdata_project/raw/airlines
+23.3 K   23.3 K   /bigdata_project/raw/airports
+565.0 M  565.0 M  /bigdata_project/raw/flights

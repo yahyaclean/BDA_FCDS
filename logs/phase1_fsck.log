@@ -1,0 +1,59 @@
+Connecting to namenode via http://localhost:50070/fsck?ugi=student&files=1&blocks=1&path=%2Fbigdata_project%2Fraw
+FSCK started by student (auth:SIMPLE) from /127.0.0.1 for path /bigdata_project/raw at Thu Dec 10 23:06:37 KST 2026
+
+/bigdata_project/raw <dir>
+/bigdata_project/raw/airlines <dir>
+/bigdata_project/raw/airlines/airlines.csv 359 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1852854795-127.0.0.1-1627178914058:blk_1074481296_740473 len=359 Live_repl=1
+
+/bigdata_project/raw/airports <dir>
+/bigdata_project/raw/airports/airports.csv 23867 bytes, replicated: replication=1, 1 block(s):  OK
+0. BP-1852854795-127.0.0.1-1627178914058:blk_1074481297_740474 len=23867 Live_repl=1
+
+/bigdata_project/raw/flights <dir>
+/bigdata_project/raw/flights/flights.csv 592406591 bytes, replicated: replication=1, 5 block(s):  OK
+0. BP-1852854795-127.0.0.1-1627178914058:blk_1074481291_740468 len=134217728 Live_repl=1
+1. BP-1852854795-127.0.0.1-1627178914058:blk_1074481292_740469 len=134217728 Live_repl=1
+2. BP-1852854795-127.0.0.1-1627178914058:blk_1074481293_740470 len=134217728 Live_repl=1
+3. BP-1852854795-127.0.0.1-1627178914058:blk_1074481294_740471 len=134217728 Live_repl=1
+4. BP-1852854795-127.0.0.1-1627178914058:blk_1074481295_740472 len=55535679 Live_repl=1
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			4
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	592430817 B
+ Total files:	3
+ Total blocks (validated):	7 (avg. block size 84632973 B)
+ Minimally replicated blocks:	7 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Thu Dec 10 23:06:37 KST 2026 in 81 milliseconds
+
+
+The filesystem under path '/bigdata_project/raw' is HEALTHY
