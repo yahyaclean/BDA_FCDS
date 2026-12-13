@@ -1,0 +1,8 @@
+size 10%: 581908 flights
+size 25%: 1454770 flights
+size 50%: 2909540 flights
+size 100%: 5819079 flights
+56.5 M   56.5 M   /bigdata_project/benchmark/size_10
+565.0 M  565.0 M  /bigdata_project/benchmark/size_100
+141.2 M  141.2 M  /bigdata_project/benchmark/size_25
+282.5 M  282.5 M  /bigdata_project/benchmark/size_50

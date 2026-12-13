@@ -1,0 +1,13 @@
+method,size_pct,run,seconds
+MapReduce,10,1,33.04
+MapReduce,10,2,21.52
+MapReduce,10,3,21.32
+MapReduce,25,1,20.97
+MapReduce,25,2,22.89
+MapReduce,25,3,21.56
+MapReduce,50,1,24.99
+MapReduce,50,2,24.04
+MapReduce,50,3,24.07
+MapReduce,100,1,43.78
+MapReduce,100,2,38.76
+MapReduce,100,3,38.79

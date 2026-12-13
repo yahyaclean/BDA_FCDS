@@ -1,0 +1,55 @@
+Pandas, 10%, run 1: 1.41 s
+Pandas, 10%, run 2: 0.8 s
+Pandas, 10%, run 3: 0.83 s
+Pandas, 25%, run 1: 2.7 s
+Pandas, 25%, run 2: 1.45 s
+Pandas, 25%, run 3: 1.44 s
+Pandas, 50%, run 1: 4.53 s
+Pandas, 50%, run 2: 2.53 s
+Pandas, 50%, run 3: 2.36 s
+Pandas, 100%, run 1: 9.36 s
+Pandas, 100%, run 2: 4.14 s
+Pandas, 100%, run 3: 4.29 s
+2026-12-14 03:49:55,430 WARN util.Utils: Your hostname, localhost.localdomain resolves to a loopback address: 127.0.0.1; using 10.0.2.15 instead (on interface enp0s3)
+2026-12-14 03:49:55,430 WARN util.Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+2026-12-14 03:49:55,748 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+[Stage 0:>                                                          (0 + 2) / 2]                                                                                [Stage 3:>                                                          (0 + 4) / 4]                                                                                [Stage 5:>                                                          (0 + 2) / 2][Stage 5:=============================>                             (1 + 1) / 2]                                                                                PySpark RDD, 10%, run 1: 1.23 s
+[Stage 8:==============>                                            (1 + 3) / 4]                                                                                PySpark DataFrame, 10%, run 1: 1.14 s
+[Stage 10:>                                                         (0 + 2) / 2]                                                                                PySpark RDD, 10%, run 2: 1.36 s
+PySpark DataFrame, 10%, run 2: 0.89 s
+[Stage 15:>                                                         (0 + 2) / 2]                                                                                PySpark RDD, 10%, run 3: 1.34 s
+PySpark DataFrame, 10%, run 3: 1.02 s
+[Stage 20:>                                                         (0 + 2) / 2][Stage 20:=============================>                            (1 + 1) / 2]                                                                                PySpark RDD, 25%, run 1: 4.7 s
+[Stage 23:=============================>                            (2 + 2) / 4]                                                                                PySpark DataFrame, 25%, run 1: 1.13 s
+[Stage 25:>                                                         (0 + 2) / 2]                                                                                PySpark RDD, 25%, run 2: 2.94 s
+[Stage 28:==============>                                           (1 + 3) / 4]                                                                                PySpark DataFrame, 25%, run 2: 1.11 s
+[Stage 30:>                                                         (0 + 2) / 2]                                                                                PySpark RDD, 25%, run 3: 2.7 s
+[Stage 33:>                                                         (0 + 4) / 4]                                                                                PySpark DataFrame, 25%, run 3: 1.27 s
+[Stage 35:>                                                         (0 + 3) / 3][Stage 35:===================>                                      (1 + 2) / 3][Stage 35:======================================>                   (2 + 1) / 3]                                                                                PySpark RDD, 50%, run 1: 7.87 s
+[Stage 38:>                                                         (0 + 4) / 4][Stage 38:===========================================>              (3 + 1) / 4]                                                                                PySpark DataFrame, 50%, run 1: 1.75 s
+[Stage 40:>                                                         (0 + 3) / 3][Stage 40:===================>                                      (1 + 2) / 3]                                                                                PySpark RDD, 50%, run 2: 5.18 s
+[Stage 43:>                                                         (0 + 4) / 4]                                                                                PySpark DataFrame, 50%, run 2: 1.63 s
+[Stage 45:>                                                         (0 + 3) / 3][Stage 45:===================>                                      (1 + 2) / 3]                                                                                PySpark RDD, 50%, run 3: 4.97 s
+[Stage 48:>                                                         (0 + 4) / 4]                                                                                PySpark DataFrame, 50%, run 3: 1.67 s
+[Stage 50:>                                                         (0 + 4) / 5][Stage 50:===========>                                              (1 + 4) / 5][Stage 50:==============================================>           (4 + 1) / 5]                                                                                PySpark RDD, 100%, run 1: 11.09 s
+[Stage 53:>                                                         (0 + 4) / 5][Stage 53:==============================================>           (4 + 1) / 5]                                                                                PySpark DataFrame, 100%, run 1: 3.41 s
+[Stage 55:>                                                         (0 + 4) / 5][Stage 55:===========>                                              (1 + 4) / 5][Stage 55:=======================>                                  (2 + 3) / 5][Stage 55:==============================================>           (4 + 1) / 5]                                                                                PySpark RDD, 100%, run 2: 7.48 s
+[Stage 58:>                                                         (0 + 4) / 5][Stage 58:==============================================>           (4 + 1) / 5]                                                                                PySpark DataFrame, 100%, run 2: 3.3 s
+[Stage 60:>                                                         (0 + 4) / 5][Stage 60:=======================>                                  (2 + 3) / 5][Stage 60:==================================>                       (3 + 2) / 5][Stage 60:==============================================>           (4 + 1) / 5]                                                                                PySpark RDD, 100%, run 3: 7.6 s
+[Stage 63:>                                                         (0 + 4) / 5][Stage 63:==============================================>           (4 + 1) / 5]                                                                                PySpark DataFrame, 100%, run 3: 3.33 s
+
+Correctness (Task 2): per input size
+  10%: methods compared = ['Pandas', 'PySpark RDD', 'PySpark DataFrame', 'MapReduce'], same groups = True, groups = 13088, largest difference = 0.00e+00
+  25%: methods compared = ['Pandas', 'PySpark RDD', 'PySpark DataFrame', 'MapReduce'], same groups = True, groups = 13349, largest difference = 0.00e+00
+  50%: methods compared = ['Pandas', 'PySpark RDD', 'PySpark DataFrame', 'MapReduce'], same groups = True, groups = 13454, largest difference = 0.00e+00
+  100%: methods compared = ['Pandas', 'PySpark RDD', 'PySpark DataFrame', 'MapReduce'], same groups = True, groups = 13516, largest difference = 0.00e+00
+
+Average time in seconds (3 runs)
+size_pct             10     25     50     100
+method                                       
+MapReduce          25.29  21.81  24.37  40.44
+Pandas              1.01   1.86   3.14   5.93
+PySpark DataFrame   1.02   1.17   1.68   3.35
+PySpark RDD         1.31   3.45   6.01   8.72

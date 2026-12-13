@@ -1,0 +1,1006 @@
+packageJobJar: [/tmp/hadoop-unjar997959830390632971/] [] /tmp/streamjob8345461706808659461.jar tmpDir=null
+2026-12-14 02:56:12,092 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:56:12,242 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:56:12,782 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0001
+2026-12-14 02:56:13,467 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:56:13,546 INFO mapreduce.JobSubmitter: number of splits:2
+2026-12-14 02:56:14,730 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0001
+2026-12-14 02:56:14,730 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:56:14,975 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:56:14,976 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:56:15,584 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0001
+2026-12-14 02:56:15,631 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0001/
+2026-12-14 02:56:15,632 INFO mapreduce.Job: Running job: job_1797184552955_0001
+2026-12-14 02:56:26,035 INFO mapreduce.Job: Job job_1797184552955_0001 running in uber mode : false
+2026-12-14 02:56:26,036 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:56:36,496 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:56:43,568 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:56:43,577 INFO mapreduce.Job: Job job_1797184552955_0001 completed successfully
+2026-12-14 02:56:43,692 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=463
+		FILE: Number of bytes written=834859
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=59242571
+		HDFS: Number of bytes written=300
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=17574
+		Total time spent by all reduces in occupied slots (ms)=3664
+		Total time spent by all map tasks (ms)=17574
+		Total time spent by all reduce tasks (ms)=3664
+		Total vcore-milliseconds taken by all map tasks=17574
+		Total vcore-milliseconds taken by all reduce tasks=3664
+		Total megabyte-milliseconds taken by all map tasks=17995776
+		Total megabyte-milliseconds taken by all reduce tasks=3751936
+	Map-Reduce Framework
+		Map input records=581909
+		Map output records=571375
+		Map output bytes=4702407
+		Map output materialized bytes=469
+		Input split bytes=244
+		Combine input records=571375
+		Combine output records=27
+		Reduce input groups=14
+		Reduce shuffle bytes=469
+		Reduce input records=27
+		Reduce output records=14
+		Spilled Records=54
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=548
+		CPU time spent (ms)=9210
+		Physical memory (bytes) snapshot=826449920
+		Virtual memory (bytes) snapshot=8407826432
+		Total committed heap usage (bytes)=649068544
+		Peak Map Physical memory (bytes)=318324736
+		Peak Map Virtual memory (bytes)=2800787456
+		Peak Reduce Physical memory (bytes)=202645504
+		Peak Reduce Virtual memory (bytes)=2807386112
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=59242327
+	File Output Format Counters 
+		Bytes Written=300
+2026-12-14 02:56:43,692 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_10
+>>> MapReduce size=10% run=1: 33.31 s
+packageJobJar: [/tmp/hadoop-unjar2889948158600290665/] [] /tmp/streamjob1980165926270715966.jar tmpDir=null
+2026-12-14 02:56:48,071 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:56:48,199 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:56:48,441 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0002
+2026-12-14 02:56:49,145 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:56:49,193 INFO mapreduce.JobSubmitter: number of splits:2
+2026-12-14 02:56:49,299 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0002
+2026-12-14 02:56:49,299 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:56:49,476 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:56:49,477 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:56:49,546 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0002
+2026-12-14 02:56:49,580 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0002/
+2026-12-14 02:56:49,582 INFO mapreduce.Job: Running job: job_1797184552955_0002
+2026-12-14 02:56:54,669 INFO mapreduce.Job: Job job_1797184552955_0002 running in uber mode : false
+2026-12-14 02:56:54,670 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:57:00,891 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:57:04,925 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:57:05,945 INFO mapreduce.Job: Job job_1797184552955_0002 completed successfully
+2026-12-14 02:57:06,024 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=463
+		FILE: Number of bytes written=834859
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=59242571
+		HDFS: Number of bytes written=300
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=9398
+		Total time spent by all reduces in occupied slots (ms)=1888
+		Total time spent by all map tasks (ms)=9398
+		Total time spent by all reduce tasks (ms)=1888
+		Total vcore-milliseconds taken by all map tasks=9398
+		Total vcore-milliseconds taken by all reduce tasks=1888
+		Total megabyte-milliseconds taken by all map tasks=9623552
+		Total megabyte-milliseconds taken by all reduce tasks=1933312
+	Map-Reduce Framework
+		Map input records=581909
+		Map output records=571375
+		Map output bytes=4702407
+		Map output materialized bytes=469
+		Input split bytes=244
+		Combine input records=571375
+		Combine output records=27
+		Reduce input groups=14
+		Reduce shuffle bytes=469
+		Reduce input records=27
+		Reduce output records=14
+		Spilled Records=54
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=299
+		CPU time spent (ms)=6480
+		Physical memory (bytes) snapshot=838696960
+		Virtual memory (bytes) snapshot=8408653824
+		Total committed heap usage (bytes)=654835712
+		Peak Map Physical memory (bytes)=322613248
+		Peak Map Virtual memory (bytes)=2801897472
+		Peak Reduce Physical memory (bytes)=208760832
+		Peak Reduce Virtual memory (bytes)=2811396096
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=59242327
+	File Output Format Counters 
+		Bytes Written=300
+2026-12-14 02:57:06,025 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_10
+>>> MapReduce size=10% run=2: 19.42 s
+packageJobJar: [/tmp/hadoop-unjar6787337961074201591/] [] /tmp/streamjob1281856493322274971.jar tmpDir=null
+2026-12-14 02:57:08,982 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:57:09,111 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:57:09,353 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0003
+2026-12-14 02:57:09,624 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:57:09,680 INFO mapreduce.JobSubmitter: number of splits:2
+2026-12-14 02:57:09,792 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0003
+2026-12-14 02:57:09,792 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:57:09,920 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:57:09,920 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:57:09,980 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0003
+2026-12-14 02:57:10,013 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0003/
+2026-12-14 02:57:10,015 INFO mapreduce.Job: Running job: job_1797184552955_0003
+2026-12-14 02:57:16,155 INFO mapreduce.Job: Job job_1797184552955_0003 running in uber mode : false
+2026-12-14 02:57:16,155 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:57:21,228 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:57:26,275 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:57:26,286 INFO mapreduce.Job: Job job_1797184552955_0003 completed successfully
+2026-12-14 02:57:26,359 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=463
+		FILE: Number of bytes written=834859
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=59242571
+		HDFS: Number of bytes written=300
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=5843
+		Total time spent by all reduces in occupied slots (ms)=1490
+		Total time spent by all map tasks (ms)=5843
+		Total time spent by all reduce tasks (ms)=1490
+		Total vcore-milliseconds taken by all map tasks=5843
+		Total vcore-milliseconds taken by all reduce tasks=1490
+		Total megabyte-milliseconds taken by all map tasks=5983232
+		Total megabyte-milliseconds taken by all reduce tasks=1525760
+	Map-Reduce Framework
+		Map input records=581909
+		Map output records=571375
+		Map output bytes=4702407
+		Map output materialized bytes=469
+		Input split bytes=244
+		Combine input records=571375
+		Combine output records=27
+		Reduce input groups=14
+		Reduce shuffle bytes=469
+		Reduce input records=27
+		Reduce output records=14
+		Spilled Records=54
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=190
+		CPU time spent (ms)=3000
+		Physical memory (bytes) snapshot=830193664
+		Virtual memory (bytes) snapshot=8411877376
+		Total committed heap usage (bytes)=630718464
+		Peak Map Physical memory (bytes)=320339968
+		Peak Map Virtual memory (bytes)=2802483200
+		Peak Reduce Physical memory (bytes)=203501568
+		Peak Reduce Virtual memory (bytes)=2807316480
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=59242327
+	File Output Format Counters 
+		Bytes Written=300
+2026-12-14 02:57:26,359 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_10
+>>> MapReduce size=10% run=3: 18.84 s
+packageJobJar: [/tmp/hadoop-unjar4037523200112286419/] [] /tmp/streamjob5957848469139602248.jar tmpDir=null
+2026-12-14 02:57:30,796 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:57:30,913 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:57:31,169 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0004
+2026-12-14 02:57:31,424 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:57:31,428 INFO net.NetworkTopology: Adding a new node: /default-rack/127.0.0.1:9866
+2026-12-14 02:57:31,477 INFO mapreduce.JobSubmitter: number of splits:2
+2026-12-14 02:57:31,571 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0004
+2026-12-14 02:57:31,571 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:57:31,705 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:57:31,706 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:57:31,758 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0004
+2026-12-14 02:57:31,792 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0004/
+2026-12-14 02:57:31,793 INFO mapreduce.Job: Running job: job_1797184552955_0004
+2026-12-14 02:57:36,889 INFO mapreduce.Job: Job job_1797184552955_0004 running in uber mode : false
+2026-12-14 02:57:36,891 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:57:44,020 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:57:48,063 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:57:48,077 INFO mapreduce.Job: Job job_1797184552955_0004 completed successfully
+2026-12-14 02:57:48,157 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=487
+		FILE: Number of bytes written=834907
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=148107229
+		HDFS: Number of bytes written=302
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=9795
+		Total time spent by all reduces in occupied slots (ms)=1938
+		Total time spent by all map tasks (ms)=9795
+		Total time spent by all reduce tasks (ms)=1938
+		Total vcore-milliseconds taken by all map tasks=9795
+		Total vcore-milliseconds taken by all reduce tasks=1938
+		Total megabyte-milliseconds taken by all map tasks=10030080
+		Total megabyte-milliseconds taken by all reduce tasks=1984512
+	Map-Reduce Framework
+		Map input records=1454771
+		Map output records=1428658
+		Map output bytes=11759279
+		Map output materialized bytes=493
+		Input split bytes=244
+		Combine input records=1428658
+		Combine output records=27
+		Reduce input groups=14
+		Reduce shuffle bytes=493
+		Reduce input records=27
+		Reduce output records=14
+		Spilled Records=54
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=170
+		CPU time spent (ms)=5400
+		Physical memory (bytes) snapshot=862285824
+		Virtual memory (bytes) snapshot=8416915456
+		Total committed heap usage (bytes)=683147264
+		Peak Map Physical memory (bytes)=322285568
+		Peak Map Virtual memory (bytes)=2802466816
+		Peak Reduce Physical memory (bytes)=222441472
+		Peak Reduce Virtual memory (bytes)=2814382080
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=148106985
+	File Output Format Counters 
+		Bytes Written=302
+2026-12-14 02:57:48,157 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_25
+>>> MapReduce size=25% run=1: 18.81 s
+packageJobJar: [/tmp/hadoop-unjar3120602650704971263/] [] /tmp/streamjob2826165503516062071.jar tmpDir=null
+2026-12-14 02:57:51,166 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:57:51,278 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:57:51,520 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0005
+2026-12-14 02:57:52,180 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:57:52,184 INFO net.NetworkTopology: Adding a new node: /default-rack/127.0.0.1:9866
+2026-12-14 02:57:52,227 INFO mapreduce.JobSubmitter: number of splits:2
+2026-12-14 02:57:52,326 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0005
+2026-12-14 02:57:52,326 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:57:52,458 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:57:52,458 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:57:52,509 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0005
+2026-12-14 02:57:52,545 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0005/
+2026-12-14 02:57:52,546 INFO mapreduce.Job: Running job: job_1797184552955_0005
+2026-12-14 02:57:58,679 INFO mapreduce.Job: Job job_1797184552955_0005 running in uber mode : false
+2026-12-14 02:57:58,680 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:58:04,772 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:58:08,809 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:58:08,826 INFO mapreduce.Job: Job job_1797184552955_0005 completed successfully
+2026-12-14 02:58:08,910 INFO mapreduce.Job: Counters: 54
+	File System Counters
+		FILE: Number of bytes read=487
+		FILE: Number of bytes written=834907
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=148107229
+		HDFS: Number of bytes written=302
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=7569
+		Total time spent by all reduces in occupied slots (ms)=1658
+		Total time spent by all map tasks (ms)=7569
+		Total time spent by all reduce tasks (ms)=1658
+		Total vcore-milliseconds taken by all map tasks=7569
+		Total vcore-milliseconds taken by all reduce tasks=1658
+		Total megabyte-milliseconds taken by all map tasks=7750656
+		Total megabyte-milliseconds taken by all reduce tasks=1697792
+	Map-Reduce Framework
+		Map input records=1454771
+		Map output records=1428658
+		Map output bytes=11759279
+		Map output materialized bytes=493
+		Input split bytes=244
+		Combine input records=1428658
+		Combine output records=27
+		Reduce input groups=14
+		Reduce shuffle bytes=493
+		Reduce input records=27
+		Reduce output records=14
+		Spilled Records=54
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=225
+		CPU time spent (ms)=4080
+		Physical memory (bytes) snapshot=860672000
+		Virtual memory (bytes) snapshot=8411901952
+		Total committed heap usage (bytes)=686292992
+		Peak Map Physical memory (bytes)=323776512
+		Peak Map Virtual memory (bytes)=2801512448
+		Peak Reduce Physical memory (bytes)=220782592
+		Peak Reduce Virtual memory (bytes)=2809876480
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=148106985
+	File Output Format Counters 
+		Bytes Written=302
+2026-12-14 02:58:08,911 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_25
+>>> MapReduce size=25% run=2: 19.24 s
+packageJobJar: [/tmp/hadoop-unjar6227063905593419916/] [] /tmp/streamjob5629247742283218829.jar tmpDir=null
+2026-12-14 02:58:11,909 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:58:12,022 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:58:12,264 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0006
+2026-12-14 02:58:12,518 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:58:12,522 INFO net.NetworkTopology: Adding a new node: /default-rack/127.0.0.1:9866
+2026-12-14 02:58:12,565 INFO mapreduce.JobSubmitter: number of splits:2
+2026-12-14 02:58:12,687 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0006
+2026-12-14 02:58:12,688 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:58:12,816 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:58:12,817 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:58:12,871 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0006
+2026-12-14 02:58:12,903 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0006/
+2026-12-14 02:58:12,904 INFO mapreduce.Job: Running job: job_1797184552955_0006
+2026-12-14 02:58:19,009 INFO mapreduce.Job: Job job_1797184552955_0006 running in uber mode : false
+2026-12-14 02:58:19,010 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:58:25,110 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:58:29,147 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:58:29,157 INFO mapreduce.Job: Job job_1797184552955_0006 completed successfully
+2026-12-14 02:58:29,232 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=487
+		FILE: Number of bytes written=834907
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=148107229
+		HDFS: Number of bytes written=302
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Data-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=7467
+		Total time spent by all reduces in occupied slots (ms)=1561
+		Total time spent by all map tasks (ms)=7467
+		Total time spent by all reduce tasks (ms)=1561
+		Total vcore-milliseconds taken by all map tasks=7467
+		Total vcore-milliseconds taken by all reduce tasks=1561
+		Total megabyte-milliseconds taken by all map tasks=7646208
+		Total megabyte-milliseconds taken by all reduce tasks=1598464
+	Map-Reduce Framework
+		Map input records=1454771
+		Map output records=1428658
+		Map output bytes=11759279
+		Map output materialized bytes=493
+		Input split bytes=244
+		Combine input records=1428658
+		Combine output records=27
+		Reduce input groups=14
+		Reduce shuffle bytes=493
+		Reduce input records=27
+		Reduce output records=14
+		Spilled Records=54
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=244
+		CPU time spent (ms)=4020
+		Physical memory (bytes) snapshot=841494528
+		Virtual memory (bytes) snapshot=8411799552
+		Total committed heap usage (bytes)=688914432
+		Peak Map Physical memory (bytes)=322560000
+		Peak Map Virtual memory (bytes)=2801729536
+		Peak Reduce Physical memory (bytes)=205074432
+		Peak Reduce Virtual memory (bytes)=2808565760
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=148106985
+	File Output Format Counters 
+		Bytes Written=302
+2026-12-14 02:58:29,233 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_25
+>>> MapReduce size=25% run=3: 18.81 s
+packageJobJar: [/tmp/hadoop-unjar7888652045233453431/] [] /tmp/streamjob8239474606802264630.jar tmpDir=null
+2026-12-14 02:58:33,575 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:58:33,687 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:58:33,927 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0007
+2026-12-14 02:58:34,180 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:58:34,233 INFO mapreduce.JobSubmitter: number of splits:3
+2026-12-14 02:58:34,343 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0007
+2026-12-14 02:58:34,343 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:58:34,475 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:58:34,475 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:58:34,526 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0007
+2026-12-14 02:58:34,558 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0007/
+2026-12-14 02:58:34,559 INFO mapreduce.Job: Running job: job_1797184552955_0007
+2026-12-14 02:58:39,659 INFO mapreduce.Job: Job job_1797184552955_0007 running in uber mode : false
+2026-12-14 02:58:39,660 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:58:46,126 INFO mapreduce.Job:  map 33% reduce 0%
+2026-12-14 02:58:50,216 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:58:51,226 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:58:51,237 INFO mapreduce.Job: Job job_1797184552955_0007 completed successfully
+2026-12-14 02:58:51,448 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=741
+		FILE: Number of bytes written=1113415
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=296213476
+		HDFS: Number of bytes written=302
+		HDFS: Number of read operations=14
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=3
+		Launched reduce tasks=1
+		Data-local map tasks=3
+		Total time spent by all maps in occupied slots (ms)=21154
+		Total time spent by all reduces in occupied slots (ms)=2475
+		Total time spent by all map tasks (ms)=21154
+		Total time spent by all reduce tasks (ms)=2475
+		Total vcore-milliseconds taken by all map tasks=21154
+		Total vcore-milliseconds taken by all reduce tasks=2475
+		Total megabyte-milliseconds taken by all map tasks=21661696
+		Total megabyte-milliseconds taken by all reduce tasks=2534400
+	Map-Reduce Framework
+		Map input records=2909541
+		Map output records=2857030
+		Map output bytes=23515471
+		Map output materialized bytes=753
+		Input split bytes=366
+		Combine input records=2857030
+		Combine output records=41
+		Reduce input groups=14
+		Reduce shuffle bytes=753
+		Reduce input records=41
+		Reduce output records=14
+		Spilled Records=82
+		Shuffled Maps =3
+		Failed Shuffles=0
+		Merged Map outputs=3
+		GC time elapsed (ms)=568
+		CPU time spent (ms)=11070
+		Physical memory (bytes) snapshot=1137025024
+		Virtual memory (bytes) snapshot=11202256896
+		Total committed heap usage (bytes)=966787072
+		Peak Map Physical memory (bytes)=315658240
+		Peak Map Virtual memory (bytes)=2801364992
+		Peak Reduce Physical memory (bytes)=193290240
+		Peak Reduce Virtual memory (bytes)=2802061312
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=296213110
+	File Output Format Counters 
+		Bytes Written=302
+2026-12-14 02:58:51,448 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_50
+>>> MapReduce size=50% run=1: 19.38 s
+packageJobJar: [/tmp/hadoop-unjar1154632995728530763/] [] /tmp/streamjob1152948023468495134.jar tmpDir=null
+2026-12-14 02:58:54,670 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:58:54,804 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:58:55,060 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0008
+2026-12-14 02:58:55,314 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:58:55,368 INFO mapreduce.JobSubmitter: number of splits:3
+2026-12-14 02:58:55,471 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0008
+2026-12-14 02:58:55,471 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:58:55,612 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:58:55,612 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:58:55,679 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0008
+2026-12-14 02:58:55,709 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0008/
+2026-12-14 02:58:55,711 INFO mapreduce.Job: Running job: job_1797184552955_0008
+2026-12-14 02:59:01,831 INFO mapreduce.Job: Job job_1797184552955_0008 running in uber mode : false
+2026-12-14 02:59:01,832 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:59:08,034 INFO mapreduce.Job:  map 33% reduce 0%
+2026-12-14 02:59:11,062 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:59:13,083 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:59:14,100 INFO mapreduce.Job: Job job_1797184552955_0008 completed successfully
+2026-12-14 02:59:14,174 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=741
+		FILE: Number of bytes written=1113415
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=296213476
+		HDFS: Number of bytes written=302
+		HDFS: Number of read operations=14
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=3
+		Launched reduce tasks=1
+		Data-local map tasks=3
+		Total time spent by all maps in occupied slots (ms)=19549
+		Total time spent by all reduces in occupied slots (ms)=2144
+		Total time spent by all map tasks (ms)=19549
+		Total time spent by all reduce tasks (ms)=2144
+		Total vcore-milliseconds taken by all map tasks=19549
+		Total vcore-milliseconds taken by all reduce tasks=2144
+		Total megabyte-milliseconds taken by all map tasks=20018176
+		Total megabyte-milliseconds taken by all reduce tasks=2195456
+	Map-Reduce Framework
+		Map input records=2909541
+		Map output records=2857030
+		Map output bytes=23515471
+		Map output materialized bytes=753
+		Input split bytes=366
+		Combine input records=2857030
+		Combine output records=41
+		Reduce input groups=14
+		Reduce shuffle bytes=753
+		Reduce input records=41
+		Reduce output records=14
+		Spilled Records=82
+		Shuffled Maps =3
+		Failed Shuffles=0
+		Merged Map outputs=3
+		GC time elapsed (ms)=365
+		CPU time spent (ms)=9720
+		Physical memory (bytes) snapshot=1192521728
+		Virtual memory (bytes) snapshot=11209232384
+		Total committed heap usage (bytes)=926941184
+		Peak Map Physical memory (bytes)=339501056
+		Peak Map Virtual memory (bytes)=2799149056
+		Peak Reduce Physical memory (bytes)=221700096
+		Peak Reduce Virtual memory (bytes)=2815873024
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=296213110
+	File Output Format Counters 
+		Bytes Written=302
+2026-12-14 02:59:14,174 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_50
+>>> MapReduce size=50% run=2: 21.00 s
+packageJobJar: [/tmp/hadoop-unjar3504524916195925946/] [] /tmp/streamjob2971573264806859773.jar tmpDir=null
+2026-12-14 02:59:17,094 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:59:17,304 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:59:17,545 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0009
+2026-12-14 02:59:17,827 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:59:17,878 INFO mapreduce.JobSubmitter: number of splits:3
+2026-12-14 02:59:17,984 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0009
+2026-12-14 02:59:17,984 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:59:18,140 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:59:18,141 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:59:18,461 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0009
+2026-12-14 02:59:18,488 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0009/
+2026-12-14 02:59:18,489 INFO mapreduce.Job: Running job: job_1797184552955_0009
+2026-12-14 02:59:24,606 INFO mapreduce.Job: Job job_1797184552955_0009 running in uber mode : false
+2026-12-14 02:59:24,606 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 02:59:30,902 INFO mapreduce.Job:  map 33% reduce 0%
+2026-12-14 02:59:33,936 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 02:59:34,950 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 02:59:35,969 INFO mapreduce.Job: Job job_1797184552955_0009 completed successfully
+2026-12-14 02:59:36,041 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=741
+		FILE: Number of bytes written=1113415
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=296213476
+		HDFS: Number of bytes written=302
+		HDFS: Number of read operations=14
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=3
+		Launched reduce tasks=1
+		Data-local map tasks=3
+		Total time spent by all maps in occupied slots (ms)=18075
+		Total time spent by all reduces in occupied slots (ms)=1582
+		Total time spent by all map tasks (ms)=18075
+		Total time spent by all reduce tasks (ms)=1582
+		Total vcore-milliseconds taken by all map tasks=18075
+		Total vcore-milliseconds taken by all reduce tasks=1582
+		Total megabyte-milliseconds taken by all map tasks=18508800
+		Total megabyte-milliseconds taken by all reduce tasks=1619968
+	Map-Reduce Framework
+		Map input records=2909541
+		Map output records=2857030
+		Map output bytes=23515471
+		Map output materialized bytes=753
+		Input split bytes=366
+		Combine input records=2857030
+		Combine output records=41
+		Reduce input groups=14
+		Reduce shuffle bytes=753
+		Reduce input records=41
+		Reduce output records=14
+		Spilled Records=82
+		Shuffled Maps =3
+		Failed Shuffles=0
+		Merged Map outputs=3
+		GC time elapsed (ms)=366
+		CPU time spent (ms)=8510
+		Physical memory (bytes) snapshot=1179348992
+		Virtual memory (bytes) snapshot=11211743232
+		Total committed heap usage (bytes)=935329792
+		Peak Map Physical memory (bytes)=324640768
+		Peak Map Virtual memory (bytes)=2800836608
+		Peak Reduce Physical memory (bytes)=222498816
+		Peak Reduce Virtual memory (bytes)=2811183104
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=296213110
+	File Output Format Counters 
+		Bytes Written=302
+2026-12-14 02:59:36,041 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_50
+>>> MapReduce size=50% run=3: 20.45 s
+packageJobJar: [/tmp/hadoop-unjar3641019059716345419/] [] /tmp/streamjob2553346314037921935.jar tmpDir=null
+2026-12-14 02:59:40,490 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:59:40,610 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 02:59:40,852 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0010
+2026-12-14 02:59:41,140 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 02:59:41,190 INFO mapreduce.JobSubmitter: number of splits:5
+2026-12-14 02:59:41,284 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0010
+2026-12-14 02:59:41,284 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 02:59:41,415 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 02:59:41,415 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 02:59:41,474 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0010
+2026-12-14 02:59:41,510 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0010/
+2026-12-14 02:59:41,511 INFO mapreduce.Job: Running job: job_1797184552955_0010
+2026-12-14 02:59:46,600 INFO mapreduce.Job: Job job_1797184552955_0010 running in uber mode : false
+2026-12-14 02:59:46,601 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 03:00:06,719 INFO mapreduce.Job:  map 36% reduce 0%
+2026-12-14 03:00:12,826 INFO mapreduce.Job:  map 50% reduce 0%
+2026-12-14 03:00:14,393 INFO mapreduce.Job:  map 80% reduce 0%
+2026-12-14 03:00:17,459 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 03:00:19,490 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 03:00:20,516 INFO mapreduce.Job: Job job_1797184552955_0010 completed successfully
+2026-12-14 03:00:21,470 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=1246
+		FILE: Number of bytes written=1670437
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=592423595
+		HDFS: Number of bytes written=303
+		HDFS: Number of read operations=20
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=5
+		Launched reduce tasks=1
+		Data-local map tasks=5
+		Total time spent by all maps in occupied slots (ms)=128738
+		Total time spent by all reduces in occupied slots (ms)=3078
+		Total time spent by all map tasks (ms)=128738
+		Total time spent by all reduce tasks (ms)=3078
+		Total vcore-milliseconds taken by all map tasks=128738
+		Total vcore-milliseconds taken by all reduce tasks=3078
+		Total megabyte-milliseconds taken by all map tasks=131827712
+		Total megabyte-milliseconds taken by all reduce tasks=3151872
+	Map-Reduce Framework
+		Map input records=5819080
+		Map output records=5714008
+		Map output bytes=47034743
+		Map output materialized bytes=1270
+		Input split bytes=620
+		Combine input records=5714008
+		Combine output records=68
+		Reduce input groups=14
+		Reduce shuffle bytes=1270
+		Reduce input records=68
+		Reduce output records=14
+		Spilled Records=136
+		Shuffled Maps =5
+		Failed Shuffles=0
+		Merged Map outputs=5
+		GC time elapsed (ms)=3109
+		CPU time spent (ms)=49310
+		Physical memory (bytes) snapshot=1741451264
+		Virtual memory (bytes) snapshot=16813334528
+		Total committed heap usage (bytes)=1477443584
+		Peak Map Physical memory (bytes)=328777728
+		Peak Map Virtual memory (bytes)=2935521280
+		Peak Reduce Physical memory (bytes)=216428544
+		Peak Reduce Virtual memory (bytes)=2808881152
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=592422975
+	File Output Format Counters 
+		Bytes Written=303
+2026-12-14 03:00:21,472 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_100
+>>> MapReduce size=100% run=1: 42.55 s
+packageJobJar: [/tmp/hadoop-unjar8549815678922699303/] [] /tmp/streamjob3889504367401674103.jar tmpDir=null
+2026-12-14 03:00:25,218 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 03:00:25,352 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 03:00:25,597 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0011
+2026-12-14 03:00:26,298 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 03:00:26,366 INFO mapreduce.JobSubmitter: number of splits:5
+2026-12-14 03:00:26,466 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0011
+2026-12-14 03:00:26,467 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 03:00:26,607 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 03:00:26,607 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 03:00:26,695 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0011
+2026-12-14 03:00:26,729 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0011/
+2026-12-14 03:00:26,731 INFO mapreduce.Job: Running job: job_1797184552955_0011
+2026-12-14 03:00:31,824 INFO mapreduce.Job: Job job_1797184552955_0011 running in uber mode : false
+2026-12-14 03:00:31,825 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 03:00:49,503 INFO mapreduce.Job:  map 59% reduce 0%
+2026-12-14 03:00:51,765 INFO mapreduce.Job:  map 79% reduce 0%
+2026-12-14 03:00:52,791 INFO mapreduce.Job:  map 87% reduce 0%
+2026-12-14 03:00:53,801 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 03:00:55,820 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 03:00:56,842 INFO mapreduce.Job: Job job_1797184552955_0011 completed successfully
+2026-12-14 03:00:57,211 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=1246
+		FILE: Number of bytes written=1670437
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=592423595
+		HDFS: Number of bytes written=303
+		HDFS: Number of read operations=20
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=6
+		Launched reduce tasks=1
+		Data-local map tasks=6
+		Total time spent by all maps in occupied slots (ms)=89632
+		Total time spent by all reduces in occupied slots (ms)=2260
+		Total time spent by all map tasks (ms)=89632
+		Total time spent by all reduce tasks (ms)=2260
+		Total vcore-milliseconds taken by all map tasks=89632
+		Total vcore-milliseconds taken by all reduce tasks=2260
+		Total megabyte-milliseconds taken by all map tasks=91783168
+		Total megabyte-milliseconds taken by all reduce tasks=2314240
+	Map-Reduce Framework
+		Map input records=5819080
+		Map output records=5714008
+		Map output bytes=47034743
+		Map output materialized bytes=1270
+		Input split bytes=620
+		Combine input records=5714008
+		Combine output records=68
+		Reduce input groups=14
+		Reduce shuffle bytes=1270
+		Reduce input records=68
+		Reduce output records=14
+		Spilled Records=136
+		Shuffled Maps =5
+		Failed Shuffles=0
+		Merged Map outputs=5
+		GC time elapsed (ms)=1828
+		CPU time spent (ms)=29930
+		Physical memory (bytes) snapshot=1747537920
+		Virtual memory (bytes) snapshot=16802496512
+		Total committed heap usage (bytes)=1509949440
+		Peak Map Physical memory (bytes)=318386176
+		Peak Map Virtual memory (bytes)=2931478528
+		Peak Reduce Physical memory (bytes)=209645568
+		Peak Reduce Virtual memory (bytes)=2804604928
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=592422975
+	File Output Format Counters 
+		Bytes Written=303
+2026-12-14 03:00:57,211 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_100
+>>> MapReduce size=100% run=2: 33.44 s
+packageJobJar: [/tmp/hadoop-unjar4648654855969980086/] [] /tmp/streamjob1307710159325687222.jar tmpDir=null
+2026-12-14 03:01:00,648 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 03:01:00,781 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-14 03:01:01,018 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/student/.staging/job_1797184552955_0012
+2026-12-14 03:01:01,904 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-14 03:01:01,952 INFO mapreduce.JobSubmitter: number of splits:5
+2026-12-14 03:01:02,051 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1797184552955_0012
+2026-12-14 03:01:02,051 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-14 03:01:02,173 INFO conf.Configuration: resource-types.xml not found
+2026-12-14 03:01:02,173 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-14 03:01:02,234 INFO impl.YarnClientImpl: Submitted application application_1797184552955_0012
+2026-12-14 03:01:02,265 INFO mapreduce.Job: The url to track the job: http://localhost:8088/proxy/application_1797184552955_0012/
+2026-12-14 03:01:02,266 INFO mapreduce.Job: Running job: job_1797184552955_0012
+2026-12-14 03:01:07,379 INFO mapreduce.Job: Job job_1797184552955_0012 running in uber mode : false
+2026-12-14 03:01:07,379 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-14 03:01:21,247 INFO mapreduce.Job:  map 40% reduce 0%
+2026-12-14 03:01:22,255 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-14 03:01:26,291 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-14 03:01:27,308 INFO mapreduce.Job: Job job_1797184552955_0012 completed successfully
+2026-12-14 03:01:27,381 INFO mapreduce.Job: Counters: 55
+	File System Counters
+		FILE: Number of bytes read=1246
+		FILE: Number of bytes written=1670437
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=592423595
+		HDFS: Number of bytes written=303
+		HDFS: Number of read operations=20
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=5
+		Launched reduce tasks=1
+		Data-local map tasks=5
+		Total time spent by all maps in occupied slots (ms)=62295
+		Total time spent by all reduces in occupied slots (ms)=2669
+		Total time spent by all map tasks (ms)=62295
+		Total time spent by all reduce tasks (ms)=2669
+		Total vcore-milliseconds taken by all map tasks=62295
+		Total vcore-milliseconds taken by all reduce tasks=2669
+		Total megabyte-milliseconds taken by all map tasks=63790080
+		Total megabyte-milliseconds taken by all reduce tasks=2733056
+	Map-Reduce Framework
+		Map input records=5819080
+		Map output records=5714008
+		Map output bytes=47034743
+		Map output materialized bytes=1270
+		Input split bytes=620
+		Combine input records=5714008
+		Combine output records=68
+		Reduce input groups=14
+		Reduce shuffle bytes=1270
+		Reduce input records=68
+		Reduce output records=14
+		Spilled Records=136
+		Shuffled Maps =5
+		Failed Shuffles=0
+		Merged Map outputs=5
+		GC time elapsed (ms)=1129
+		CPU time spent (ms)=17510
+		Physical memory (bytes) snapshot=1723678720
+		Virtual memory (bytes) snapshot=16808382464
+		Total committed heap usage (bytes)=1509949440
+		Peak Map Physical memory (bytes)=312770560
+		Peak Map Virtual memory (bytes)=2802761728
+		Peak Reduce Physical memory (bytes)=211779584
+		Peak Reduce Virtual memory (bytes)=2808070144
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=592422975
+	File Output Format Counters 
+		Bytes Written=303
+2026-12-14 03:01:27,381 INFO streaming.StreamJob: Output directory: /bigdata_project/output/mr_avg_delay_100
+>>> MapReduce size=100% run=3: 28.23 s
+done
+method,size_pct,run,seconds
+MapReduce,10,1,33.31
+MapReduce,10,2,19.42
+MapReduce,10,3,18.84
+MapReduce,25,1,18.81
+MapReduce,25,2,19.24
+MapReduce,25,3,18.81
+MapReduce,50,1,19.38
+MapReduce,50,2,21.00
+MapReduce,50,3,20.45
+MapReduce,100,1,42.55
+MapReduce,100,2,33.44
+MapReduce,100,3,28.23
