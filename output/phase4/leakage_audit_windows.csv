@@ -1,0 +1,13 @@
+feature family,window (h),flights,max |count diff|,max |mean diff|,window ends before cutoff,all events before cutoff
+origin departures,1,60,0.0,0.0,True,True
+origin departures,3,60,0.0,0.0,True,True
+origin departures,6,60,0.0,0.0,True,True
+destination arrivals,1,60,0.0,0.0,True,True
+destination arrivals,3,60,0.0,0.0,True,True
+destination arrivals,6,60,0.0,0.0,True,True
+origin x airline,3,60,0.0,0.0,True,True
+origin x airline,6,60,0.0,0.0,True,True
+origin cancellation rate,3,60,0.0,0.0,True,True
+origin cancellation rate,6,60,0.0,0.0,True,True
+dest. cancellation rate,3,60,0.0,0.0,True,True
+dest. cancellation rate,6,60,0.0,0.0,True,True
