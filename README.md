@@ -28,7 +28,7 @@ Tools: HDFS, PySpark (SQL, DataFrame, RDD), Hadoop Streaming MapReduce on YARN, 
 |---|---|
 | `report/` | Final report (PDF) |
 | `notebooks/` | Executed notebooks with their outputs: `02_cleaning_eda_run_final.ipynb`, `03_mapreduce_vs_spark.ipynb`, `04_Phase_ML.ipynb`, `04_structured_streaming.ipynb` |
-| `scripts/` | Python and shell scripts: `mapper.py`, `combiner.py`, `reducer.py` (Task 1), `mapper_task2.py`, `combiner_task2.py`, `reducer_task2.py` (Task 2), `phase3_*` benchmark and run scripts, `phase2_verify.py` (read-only check of the Phase 2 result), `phase4_stream_prepare.py`, `phase4_stream.py` |
+| `scripts/` | Python and shell scripts: `mapper.py`, `combiner.py`, `reducer.py` (Task 1), `mapper_task2.py`, `combiner_task2.py`, `reducer_task2.py` (Task 2), `phase3_*` benchmark and run scripts, `phase4_stream_prepare.py`, `phase4_stream.py` |
 | `logs/` | Terminal execution logs of the scripts |
 | `output/` | Result CSV files and `figures/` (charts), `phase4/` (ML results and charts) |
 | `docs/` | Documentation of every phase |
@@ -38,10 +38,7 @@ Tools: HDFS, PySpark (SQL, DataFrame, RDD), Hadoop Streaming MapReduce on YARN, 
 
 **Phase 1.** Storage in HDFS (step 3 above). Documentation: `docs/Phase1_Documentation.md`.
 
-**Phase 2.** Run `notebooks/02_cleaning_eda_run_final.ipynb` (PySpark, local mode). It reads `/bigdata_project/raw/flights` and writes `/bigdata_project/processed/flights_clean_parquet` (47 columns, Parquet). It was executed in Jupyter, so its outputs are stored in the notebook. `scripts/phase2_verify.py` re-opens the saved Parquet and prints the check numbers (`logs/phase2_verify.log`):
-```
-{ hdfs dfs -ls -R /bigdata_project/processed; hdfs dfs -du -s -h /bigdata_project/processed; PYSPARK_PYTHON=python3 python3 scripts/phase2_verify.py; } 2>&1 | tee logs/phase2_verify.log
-```
+**Phase 2.** Run `notebooks/02_cleaning_eda_run_final.ipynb` (PySpark, local mode). It reads `/bigdata_project/raw/flights` and writes `/bigdata_project/processed/flights_clean_parquet` (47 columns, Parquet). It was executed in Jupyter, so its outputs are stored in the notebook.
 
 **Phase 3** (MapReduce against Pandas, PySpark RDD and PySpark DataFrame). Start YARN for the MapReduce steps and stop it for the Spark and Pandas steps.
 ```
