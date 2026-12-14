@@ -72,7 +72,7 @@ The delay distribution is strongly right-skewed (see section 4), so the IQR rule
 | `route` | origin-destination pair |
 | `distance_band` | Short (<500 mi), Medium (500–1499 mi), Long (1500+ mi) |
 | `is_late` | 1 if arrival delay ≥ 15 minutes (completed flights only) |
-| `is_departure_late` | 1 if departure delay ≥ 15 minutes (completed flights only) |
+| `is_departure_late` | 1 if departure delay ≥ 15 minutes (any flight with a recorded departure delay, including diverted flights) |
 | `total_cause_delay_min` | sum of the five delay-cause columns |
 | `is_outlier_arrival_delay`, `is_outlier_departure_delay`, `is_outlier` | IQR flags |
 | `origin_in_lookup`, `dest_in_lookup` | airport code found in airports.csv |
