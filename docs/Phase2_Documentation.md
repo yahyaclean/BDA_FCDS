@@ -1,6 +1,6 @@
 # Phase 2 – Data Cleaning, Preprocessing and Exploratory Analysis
 
-Notebook: `02_cleaning_eda.ipynb` (executed, outputs preserved). Engine: PySpark 3.1.2, local mode (2 cores, 1 GB driver). Input: `hdfs://localhost:9000/bigdata_project/raw/flights` (5,819,079 rows, 31 columns). Output: `hdfs://localhost:9000/bigdata_project/processed/flights_clean_parquet` (5,819,079 rows, 47 columns, Parquet). Figures: `~/bigdata_project/output/figures/` (9 PNG files).
+Notebook: `02_cleaning_eda_run_final.ipynb` (executed, outputs preserved). Engine: PySpark 3.1.2, local mode (2 cores, 1 GB driver). Input: `hdfs://localhost:9000/bigdata_project/raw/flights` (5,819,079 rows, 31 columns). Output: `hdfs://localhost:9000/bigdata_project/processed/flights_clean_parquet` (5,819,079 rows, 47 columns, Parquet). Figures: `~/bigdata_project/output/figures/` (9 PNG files).
 
 ## 1. Data audit
 
